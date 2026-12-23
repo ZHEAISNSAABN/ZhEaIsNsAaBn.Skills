@@ -1,0 +1,1 @@
+ruff==0.17.8  # layer 1 Python lint in quality CI
