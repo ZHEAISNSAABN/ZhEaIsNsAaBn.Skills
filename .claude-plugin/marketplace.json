@@ -5,5 +5,28 @@
     "name": "Hassan Mohamed Ragai",
     "url": "https://hassanragai.dev"
   },
-  "plugins": []
+  "plugins": [
+    {
+      "name": "search-unsearchable",
+      "description": "Taxonomy-first search skill: Phase 0 map, category enumeration, deep search opening pages, relations verification, coverage gate and counted diagnostic.",
+      "version": "2.3.0",
+      "source": {
+        "source": "github",
+        "repo": "ZHEAISNSAABN/ZhEaIsNsAaBn.SearchUnsearchable",
+        "ref": "Prod",
+        "sha": "12f7efd7f122d52dc60b29b1f0e3f7c93efb0e8c"
+      }
+    },
+    {
+      "name": "branding-maker",
+      "description": "Brand naming and logo maker with evidence gates",
+      "version": "0.1.0",
+      "source": {
+        "source": "github",
+        "repo": "ZHEAISNSAABN/ZhEaIsNsAaBn.BrandingMaker",
+        "ref": "Prod",
+        "sha": "82abb7618e17e9b134cb35bd92870ced863d7161"
+      }
+    }
+  ]
 }
