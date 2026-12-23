@@ -20,12 +20,12 @@
     {
       "name": "branding-maker",
       "description": "Brand naming and logo maker with evidence gates",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "source": {
         "source": "github",
         "repo": "ZHEAISNSAABN/ZhEaIsNsAaBn.BrandingMaker",
         "ref": "Prod",
-        "sha": "1c29b6963ec89108bb3ed8dd63b2484afe440bb3"
+        "sha": "baed912cc7d4c5587ff429d15a54918c63e388c5"
       }
     }
   ]
