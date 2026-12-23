@@ -32,11 +32,9 @@ npx skills add <owner>/<repo>
 
 ## Catalog
 
-No entries yet — the first skills land by pull request from their owners.
-
 | Name | Version | Description | Repository |
 | --- | --- | --- | --- |
-| — | — | — | — |
+| search-unsearchable | 2.3.0 | Taxonomy-first search skill: Phase 0 map, category enumeration, deep search opening pages, relations verification, coverage gate and counted diagnostic. | [ZhEaIsNsAaBn.SearchUnsearchable](https://github.com/ZHEAISNSAABN/ZhEaIsNsAaBn.SearchUnsearchable) |
 
 ## Publish your skill here
 
