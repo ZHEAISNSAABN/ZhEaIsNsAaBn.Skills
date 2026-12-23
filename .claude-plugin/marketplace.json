@@ -9,12 +9,12 @@
     {
       "name": "search-unsearchable",
       "description": "Taxonomy-first search skill: Phase 0 map, category enumeration, deep search opening pages, relations verification, coverage gate and counted diagnostic.",
-      "version": "2.3.4",
+      "version": "2.3.5",
       "source": {
         "source": "github",
         "repo": "ZHEAISNSAABN/ZhEaIsNsAaBn.SearchUnsearchable",
         "ref": "Prod",
-        "sha": "23b3c5fea003d7f862b0dea7f350cc0e89225f8f"
+        "sha": "d1231012f61f04fa34e96f5315d19f680364af44"
       }
     },
     {
