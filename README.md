@@ -34,7 +34,7 @@ npx skills add <owner>/<repo>
 
 | Name | Version | Description | Repository |
 | --- | --- | --- | --- |
-| search-unsearchable | 2.3.2 | Taxonomy-first search skill: Phase 0 map, category enumeration, deep search opening pages, relations verification, coverage gate and counted diagnostic. | [ZhEaIsNsAaBn.SearchUnsearchable](https://github.com/ZHEAISNSAABN/ZhEaIsNsAaBn.SearchUnsearchable) |
+| search-unsearchable | 2.3.3 | Taxonomy-first search skill: Phase 0 map, category enumeration, deep search opening pages, relations verification, coverage gate and counted diagnostic. | [ZhEaIsNsAaBn.SearchUnsearchable](https://github.com/ZHEAISNSAABN/ZhEaIsNsAaBn.SearchUnsearchable) |
 
 ## Publish your skill here
 
