@@ -9,23 +9,23 @@
     {
       "name": "search-unsearchable",
       "description": "Taxonomy-first search skill: Phase 0 map, category enumeration, deep search opening pages, relations verification, coverage gate and counted diagnostic.",
-      "version": "2.3.0",
+      "version": "2.3.1",
       "source": {
         "source": "github",
         "repo": "ZHEAISNSAABN/ZhEaIsNsAaBn.SearchUnsearchable",
         "ref": "Prod",
-        "sha": "12f7efd7f122d52dc60b29b1f0e3f7c93efb0e8c"
+        "sha": "632deaba23222a98ee5af2c7469aef29231ac71b"
       }
     },
     {
       "name": "branding-maker",
       "description": "Brand naming and logo maker with evidence gates",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "source": {
         "source": "github",
         "repo": "ZHEAISNSAABN/ZhEaIsNsAaBn.BrandingMaker",
         "ref": "Prod",
-        "sha": "a424c69cfcdffe15d2043b1f59a10590fd766b7f"
+        "sha": "e03c5eea5df0183d47ead57e9358a56209bf0748"
       }
     }
   ]
