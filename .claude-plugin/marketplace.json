@@ -27,6 +27,17 @@
         "ref": "Prod",
         "sha": "03c949139113f63382bda30d121b1f967dd5415a"
       }
+    },
+    {
+      "name": "slopthreshold-review",
+      "description": "SlopThreshold Review (Core): senior-level code review for .NET, Python, Angular, React, React Native and Astro, with a tiered style guide and judgment-only findings. Sonar and ZhEaIsNsAaBn editions ride in the same bundle under skills/.",
+      "version": "2.8.0",
+      "source": {
+        "source": "github",
+        "repo": "ZHEAISNSAABN/ZhEaIsNsAaBn.SlopThreshold",
+        "ref": "Prod",
+        "sha": "6ded9f34e32b4b9549dbb9847f2d6f9859d71ad2"
+      }
     }
   ]
 }
