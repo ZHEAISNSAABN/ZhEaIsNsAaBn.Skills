@@ -4,22 +4,22 @@
   "skills": [
     {
       "name": "search-unsearchable",
-      "version": "2.3.5",
+      "version": "2.3.6",
       "description": "Taxonomy-first search skill: Phase 0 map, category enumeration, deep search opening pages, relations verification, coverage gate and counted diagnostic.",
       "repository": "ZHEAISNSAABN/ZhEaIsNsAaBn.SearchUnsearchable",
       "ref": "Prod",
-      "commit": "d1231012f61f04fa34e96f5315d19f680364af44",
+      "commit": "f7f10983691977bc7e0160d03f935c6fb9b84454",
       "path": "skills/search-unsearchable",
       "license": "MIT",
       "homepage": "https://github.com/ZHEAISNSAABN/ZhEaIsNsAaBn.SearchUnsearchable"
     },
     {
       "name": "branding-maker",
-      "version": "0.1.8",
+      "version": "0.1.9",
       "description": "Brand naming and logo maker with evidence gates",
       "repository": "ZHEAISNSAABN/ZhEaIsNsAaBn.BrandingMaker",
       "ref": "Prod",
-      "commit": "bcb64faa810eccb2c72431b1cfe8611827562824",
+      "commit": "92f03e9ca535fd7c884c5d9a1793fc905460256c",
       "path": "skills/branding-maker",
       "license": "MIT",
       "homepage": "https://github.com/ZHEAISNSAABN/ZhEaIsNsAaBn.BrandingMaker"
