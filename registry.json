@@ -23,6 +23,17 @@
       "path": "skills/branding-maker",
       "license": "MIT",
       "homepage": "https://github.com/ZHEAISNSAABN/ZhEaIsNsAaBn.BrandingMaker"
+    },
+    {
+      "name": "slopthreshold-review",
+      "version": "2.8.0",
+      "description": "SlopThreshold Review (Core): senior-level code review for .NET, Python, Angular, React, React Native and Astro, with a tiered style guide and judgment-only findings. Sonar and ZhEaIsNsAaBn editions ride in the same bundle under skills/.",
+      "repository": "ZHEAISNSAABN/ZhEaIsNsAaBn.SlopThreshold",
+      "ref": "Prod",
+      "commit": "6ded9f34e32b4b9549dbb9847f2d6f9859d71ad2",
+      "path": "skills/slopthreshold-review",
+      "license": "MIT",
+      "homepage": "https://github.com/ZHEAISNSAABN/ZhEaIsNsAaBn.SlopThreshold"
     }
   ]
 }
