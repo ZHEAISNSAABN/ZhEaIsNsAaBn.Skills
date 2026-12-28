@@ -15,11 +15,11 @@
     },
     {
       "name": "branding-maker",
-      "version": "0.1.11",
+      "version": "0.1.12",
       "description": "Brand naming and logo maker with evidence gates",
       "repository": "ZHEAISNSAABN/ZhEaIsNsAaBn.BrandingMaker",
       "ref": "Prod",
-      "commit": "3df3f8596bb999356aa089c6e86d3c6eef61ab21",
+      "commit": "740f135b4439a1e21193a22b47a1dffcce59158e",
       "path": "skills/branding-maker",
       "license": "MIT",
       "homepage": "https://github.com/ZHEAISNSAABN/ZhEaIsNsAaBn.BrandingMaker"
