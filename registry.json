@@ -8,7 +8,7 @@
       "description": "Taxonomy-first search skill: Phase 0 map, category enumeration, deep search opening pages, relations verification, coverage gate and counted diagnostic.",
       "repository": "ZHEAISNSAABN/ZhEaIsNsAaBn.SearchUnsearchable",
       "ref": "Prod",
-      "commit": "b31b0bf6c04d860920d2ed4dd6c0a9965668c276",
+      "commit": "7c7dfa0fee5679d41cf7722f6eae3f2099fb1b57",
       "path": "skills/search-unsearchable",
       "license": "MIT",
       "homepage": "https://github.com/ZHEAISNSAABN/ZhEaIsNsAaBn.SearchUnsearchable"
@@ -26,11 +26,11 @@
     },
     {
       "name": "slopthreshold-review",
-      "version": "2.8.0",
+      "version": "2.9.0",
       "description": "SlopThreshold Review (Core): senior-level code review for .NET, Python, Angular, React, React Native and Astro, with a tiered style guide and judgment-only findings. Sonar and ZhEaIsNsAaBn editions ride in the same bundle under skills/.",
       "repository": "ZHEAISNSAABN/ZhEaIsNsAaBn.SlopThreshold",
       "ref": "Prod",
-      "commit": "6ded9f34e32b4b9549dbb9847f2d6f9859d71ad2",
+      "commit": "ad916e63960b2813c291cf98173886373847d445",
       "path": "skills/slopthreshold-review",
       "license": "MIT",
       "homepage": "https://github.com/ZHEAISNSAABN/ZhEaIsNsAaBn.SlopThreshold"
