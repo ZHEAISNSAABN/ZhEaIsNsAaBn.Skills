@@ -34,8 +34,8 @@ npx skills add <owner>/<repo>
 
 | Name | Version | Description | Repository |
 | --- | --- | --- | --- |
-| search-unsearchable | 2.4.0 | Taxonomy-first search skill: Phase 0 map, category enumeration, deep search opening pages, relations verification, coverage gate and counted diagnostic. | [ZhEaIsNsAaBn.SearchUnsearchable](https://github.com/ZHEAISNSAABN/ZhEaIsNsAaBn.SearchUnsearchable) |
-| slopthreshold-review | 2.9.0 | SlopThreshold Review (Core): senior-level code review for .NET, Python, Angular, React, React Native and Astro, with a tiered style guide and judgment-only findings. Sonar and ZhEaIsNsAaBn editions ride in the same bundle under skills/. | [ZhEaIsNsAaBn.SlopThreshold](https://github.com/ZHEAISNSAABN/ZhEaIsNsAaBn.SlopThreshold) |
+| search-unsearchable | 2.5.2 | Taxonomy-first search skill: Phase 0 map, category enumeration, deep search opening pages, relations verification, coverage gate and counted diagnostic. | [ZhEaIsNsAaBn.SearchUnsearchable](https://github.com/ZHEAISNSAABN/ZhEaIsNsAaBn.SearchUnsearchable) |
+| slopthreshold-review | 2.9.1 | SlopThreshold Review (Core): senior-level code review for .NET, Python, Angular, React, React Native and Astro, with a tiered style guide and judgment-only findings. Sonar and ZhEaIsNsAaBn editions ride in the same bundle under skills/. | [ZhEaIsNsAaBn.SlopThreshold](https://github.com/ZHEAISNSAABN/ZhEaIsNsAaBn.SlopThreshold) |
 
 ## Publish your skill here
 
