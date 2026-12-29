@@ -4,11 +4,11 @@
   "skills": [
     {
       "name": "search-unsearchable",
-      "version": "2.5.3",
+      "version": "2.5.4",
       "description": "Taxonomy-first search skill: Phase 0 map, category enumeration, deep search opening pages, relations verification, coverage gate and counted diagnostic.",
       "repository": "ZHEAISNSAABN/ZhEaIsNsAaBn.SearchUnsearchable",
       "ref": "Prod",
-      "commit": "12aedad2c4a9cebdbebe0a725495b58027fd052d",
+      "commit": "bf106085e33e431f89a3ef7b996635f8f3d78932",
       "path": "skills/search-unsearchable",
       "license": "MIT",
       "homepage": "https://github.com/ZHEAISNSAABN/ZhEaIsNsAaBn.SearchUnsearchable"
